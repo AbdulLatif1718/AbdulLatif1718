@@ -1,6 +1,6 @@
 ## About Me
 
-# Sulley Abdul Latif
+# Abdul Latif Sulley
 I’m a software engineer, product builder, and founder building AI-powered software and digital infrastructure across Africa.
 
 At TechVerge Africa, I build and ship products across AI, fintech, agritech, and emerging technologies, from intelligent applications and APIs to real-time systems and user-centered digital experiences. I’m interested in systems that are practical, scalable, and built to solve real-world problems.
