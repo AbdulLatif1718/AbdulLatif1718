@@ -1,12 +1,9 @@
 ## About Me
 
 # Sulley Abdul Latif
-I’m a software engineer and founder focused on building production-grade systems
-across fintech, agritech, and emerging technologies in Africa.
+I’m a software engineer, product builder, and founder building AI-powered software and digital infrastructure across Africa.
 
-Currently building at TechVerge Africa, where I design and deploy secure APIs,
-transaction systems, and internal tools. I care deeply about system design,
-clean architecture, and solving real-world problems at scale.
+At TechVerge Africa, I build and ship products across AI, fintech, agritech, and emerging technologies, from intelligent applications and APIs to real-time systems and user-centered digital experiences. I’m interested in systems that are practical, scalable, and built to solve real-world problems.
 
 
 - **Email**: [sulleyabdullatif2@gmail.com](mailto:sulleyabdullatif2@gmail.com) 
@@ -14,7 +11,7 @@ clean architecture, and solving real-world problems at scale.
 - **Twitter**: [X](https://x.com/MrLogic1718)
 
 ### Tech Stack
-- Languages: JavaScript, TypeScript, SQL
+- Languages: JavaScript, TypeScript, SQL, Python
 - Backend: Node.js, Express, NestJS
 - Frontend: React, Next.js
 - Databases: PostgreSQL
