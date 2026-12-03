@@ -1,3 +1,5 @@
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=AbdulLatif1718&theme=0)](https://git-wrapped.com/profiles/AbdulLatif1718)
+
 ## About Me
 
 # Abdul Latif Sulley
